@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Surprise ✨</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap"rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<body>
+    <!-- <div class="color-blobs">
+  <span></span>
+  <span></span>
+  <span></span>
+</div> -->
+
+    <div class="floating">
+        <span>🌸</span>
+        <span>🎨</span>
+        <span>🌈</span>
+        <span>💖</span>
+    </div>
+
+    <!-- 1️⃣ Intro Card -->
+    <section class="card" id="intro">
+        <h1>A little Holi surprise 💛 🌸✨</h1>
+        <p>A colorful little surprise is waiting for you… 🌈✨</p>
+        <button id="openBtn">Open Surprise</button>
+    </section>
+
+   <!-- 2️⃣ Color Heart Card -->
+<section class="card hidden" id="heart">
+
+    <h2>Color This one 💖</h2>
+
+    <p class="heart-instruction">
+        Tap 4 colors to fill the heart 💖
+    </p>
+
+    <div class="heart-outline">
+        <div class="heart-fill"></div>
+    </div>
+
+    <div class="colors">
+        <span class="color" data-color="#ff4d6d"></span>
+        <span class="color" data-color="#ffbe0b"></span>
+        <span class="color" data-color="#00c2a8"></span>
+        <span class="color" data-color="#8338ec"></span>
+    </div>
+
+    <p id="heartMessage"></p>
+
+</section>
+
+    <!-- 3️⃣ Happy Holi Card -->
+    <section class="card hidden" id="holi">
+        <img src="https://media.tenor.com/jKWsh55iOFAAAAAj/bubu-dudu-sseeyall.gif" alt="Cute animation">
+        <h2>Happy Holi! 🌸</h2>
+        <p>Celebrate the festival of colors with smiles, love, and lots of fun, Wishing you a Holi full of vibrant colors and beautiful memories 🌸 🎉 ✨</p>
+        <button id="nextFromHoli">Next 💖</button>
+    </section>
+
+
+    <!-- 4️⃣ Special Message Card -->
+    <section class="card hidden" id="message">
+        <h2>A Special Message For You 💌</h2>
+        <button id="openMessage">Open Me</button>
+    </section>
+
+    <!-- 5️⃣ Paragraph Card -->
+    <section class="card hidden" id="paragraph">
+        <p id="typedText"></p>
+        <button id="lastThingBtn" class="hidden">One Last Thing 💖</button>
+    </section>
+
+    <!-- 5️⃣ Final Press & Hold -->
+    <!-- 6️⃣ Press & Hold Card -->
+    <section class="card hidden" id="final">
+        <h2>Sending You Happy Holi 🎨</h2>
+
+        <button id="holdBtn">Press & Hold</button>
+
+        <div class="progress-wrapper">
+            <div class="progress-bar"></div>
+            <span id="percentText">0%</span>
+        </div>
+    </section>
+
+    <!-- 7️⃣ Final Message Card -->
+    <section class="card hidden" id="finalMessageCard">
+        <img src="./assets/holi.jpeg" alt="Holi Color">
+        <h2>Happy Holi 🌈</h2>
+        <p class="holi-text">
+            To the Person who makes every day a little brighter and more colorful,
+            may your life always be filled with happiness and beautiful moments 🤍
+        </p>
+
+        <button id="shareBtn">Share 💌</button>
+        <button id="backBtn">Back To Start</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

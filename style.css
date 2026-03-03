@@ -1,0 +1,343 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffe0ec, #e0f7fa, #fff5cc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Card Design */
+.card {
+    background:  linear-gradient(135deg, #ffe0ec, #fff3b0, #caffbf);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: fadeIn 0.6s ease-in-out;
+    transition: opacity 0.6s ease;
+    
+}
+
+/* Hide sections */
+.hidden {
+    opacity: 0;
+    pointer-events: none; 
+     position: absolute;
+    
+}
+
+/* Headings */
+h1, h2 {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #666;
+    font-size: 15px;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(45deg, #ff4d6d, #ff758f);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Heart Section */
+.heart-outline {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    margin: 25px auto;
+    background: white;
+    transform: rotate(-45deg);
+    transition: background 0.2s ease;
+}
+
+/* Top circles */
+.heart-outline::before,
+.heart-outline::after {
+    content: "";
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background: inherit;   /* important */
+    border-radius: 50%;
+}
+.heart-outline {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+/* Left circle */
+.heart-outline::before {
+    top: -25px;
+    left: 0;
+}
+
+/* Right circle */
+.heart-outline::after {
+    left: 25px;
+    top: 0;
+}
+.colors {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.color {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.color:nth-child(1) { background: #ff4d6d; }
+.color:nth-child(2) { background: #ffbe0b; }
+.color:nth-child(3) { background: #00c2a8; }
+.color:nth-child(4) { background: #8338ec; }
+
+/* Image Styling */
+.card img {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+/* Final Image */
+#surpriseImage img {
+    width: 150px;
+    margin-top: 20px;
+}
+
+
+#finalMessageCard img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes floatPic {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+#finalMessageCard img {
+    animation: floatPic 3s ease-in-out infinite;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .card {
+        padding: 30px 20px;
+    }
+}
+
+.floating span {
+    position: absolute;
+    font-size: 24px;
+    animation: float 6s infinite linear;
+}
+
+.floating span:nth-child(1){ left:10%; animation-duration:8s; }
+.floating span:nth-child(2){ left:30%; animation-duration:6s; }
+.floating span:nth-child(3){ left:60%; animation-duration:7s; }
+.floating span:nth-child(4){ left:80%; animation-duration:9s; }
+
+@keyframes float {
+    0% { top: 100%; opacity: 0; }
+    50% { opacity: 1; }
+    100% { top: -10%; opacity: 0; }
+}
+
+.hold-container {
+    position: relative;
+    width: 200px;
+    margin: 20px auto;
+}
+
+.progress {
+    position: absolute;
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(45deg,#ff4d6d,#ffbe0b);
+    border-radius: 25px;
+    transition: width 1.5s linear;
+    z-index: 0;
+}
+
+#holdBtn {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+}
+
+.progress-wrapper {
+    position: relative;
+    width: 220px;
+    height: 30px;
+    background: #eee;
+    border-radius: 20px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(45deg,#ff4d6d,#ffbe0b);
+    transition: width 0.1s linear;
+}
+
+#percentText {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    line-height: 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+#nextFromHoli {
+    margin-top: 15px;
+}
+
+
+/*adding new fonts */
+h1, h2 {
+    font-family: 'Pacifico', cursive;
+}
+
+p, button {
+    font-family: 'Poppins', sans-serif;
+}
+
+.card p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    /* color: #333; */
+}
+
+
+#finalMessageCard p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: 0.4px;
+}
+
+/* adding the heart color animation */
+.color {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.color:hover {
+    transform: scale(1.15);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.heart-outline {
+    transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+.heart-colored {
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.4);
+}
+
+.fade-in-text {
+    animation: fadeInText 0.8s ease forwards;
+}
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* animated hloi text */
+.holi-text {
+    font-weight: 500;
+    font-size: 16px;
+    display: inline-block;
+
+    background: linear-gradient(
+        90deg,
+        #ff4d6d,
+        #ffbe0b,
+        #00c2a8,
+        #8338ec
+    );
+
+    background-size: 300% 100%;
+    background-position: 0% 0%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.animate-holi-text {
+    animation: gradientMove 4s linear infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 0%; }
+    100% { background-position: 300% 0%; }
+}
+
+.heart-instruction {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+    animation: pulseHint 1.5s infinite;
+}
+
+@keyframes pulseHint {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}
